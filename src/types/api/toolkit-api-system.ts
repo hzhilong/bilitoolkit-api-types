@@ -1,0 +1,32 @@
+import type { AppLog } from '../app-log'
+import type { AppThemeState } from '../app-theme'
+
+/**
+ * 系统相关的API
+ */
+export interface ToolkitSystemApi {
+  /**
+   * 使用系统默认浏览器浏览网页
+   */
+  browsePage(path: string): Promise<void>
+
+  /**
+   * 打开资源管理器并定位到文件或者文件夹
+   */
+  showItemInFolder(path: string): Promise<void>
+
+  /**
+   * 保存日志
+   */
+  saveLog(appLog: AppLog): Promise<void>
+
+  /**
+   * 系统是否处于深色模式（系统模式，非应用设置）
+   */
+  shouldUseDarkColors(): Promise<boolean>
+
+  /**
+   * 获取应用主题状态
+   */
+  getAppThemeState(): Promise<AppThemeState>
+}
