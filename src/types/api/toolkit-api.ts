@@ -3,7 +3,6 @@ import type { ToolkitBiliApi } from './toolkit-api-bili'
 import type { ToolkitDBApi } from './toolkit-api-db'
 import type { ToolkitEventApi } from './toolkit-api-event'
 import type { ToolkitFileApi } from './toolkit-api-file'
-import type { ToolkitGlobalDataApi } from './toolkit-api-global'
 import type { ToolkitSystemApi } from './toolkit-api-system'
 import type { ToolkitWindowApi } from './toolkit-api-window'
 
@@ -23,10 +22,6 @@ export interface ToolkitApi {
    * 数据库API
    */
   db: ToolkitDBApi
-  /**
-   * 全局数据API
-   */
-  global: ToolkitGlobalDataApi
   /**
    * 文件API
    */

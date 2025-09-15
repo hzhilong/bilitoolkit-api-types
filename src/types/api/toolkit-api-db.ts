@@ -12,33 +12,33 @@ export interface ToolkitDBApi {
    * 读取文档
    * @param  id 文档id
    */
-  read(id: string): Promise<object>
+  read<T = unknown>(id: string): Promise<T>
 
   /**
    * 初始化文档
    * @param id    文档id
    * @param defaultData  文档默认内容
    */
-  init(id: string, defaultData: object): Promise<object>
+  init<T = unknown>(id: string, defaultData: T): Promise<T>
 
   /**
    * 批量读取文档
    * @param  idPrefix 文档id前缀，为空则获取所有
    */
-  bulkRead(idPrefix?: string): Promise<object[]>
+  bulkRead<T = unknown>(idPrefix?: string): Promise<T[]>
 
   /**
    * 写入文档
    * @param  id 文档id
    * @param data 文档内容
    */
-  write(id: string, data: object): Promise<void>
+  write<T = unknown>(id: string, data: T): Promise<void>
 
   /**
    * 批量写入文档
    * @param docs 文档
    */
-  bulkWrite(docs: { id: string; data: object }[]): Promise<void>
+  bulkWrite<T = unknown>(docs: { id: string; data: T }[]): Promise<void>
 
   /**
    * 删除文档

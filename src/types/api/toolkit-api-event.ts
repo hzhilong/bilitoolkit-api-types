@@ -23,12 +23,10 @@ export interface ToolkitEventApi {
   /**
    * 监听事件
    */
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  on(eventName: string, listener: (...data: any[]) => void): Promise<void>
+  on(eventName: string, listener: (...data: unknown[]) => void): Promise<void>
 
   /**
    * 发射事件
    */
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  emit(eventName: string, ...data: any[]): Promise<void>
+  emit(eventName: string, ...data: unknown[]): Promise<void>
 }
