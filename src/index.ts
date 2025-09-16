@@ -5,6 +5,7 @@ export * from "./types/api/toolkit-api-bili";
 export * from "./types/api/toolkit-api-db";
 export * from "./types/api/toolkit-api-event";
 export * from "./types/api/toolkit-api-file";
+export * from "./types/api/toolkit-api-global";
 export * from "./types/api/toolkit-api-system";
 export * from "./types/api/toolkit-api-window";
 export * from "./types/api/toolkit-api";

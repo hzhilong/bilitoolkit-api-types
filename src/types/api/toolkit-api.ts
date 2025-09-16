@@ -5,6 +5,7 @@ import type { ToolkitEventApi } from './toolkit-api-event'
 import type { ToolkitFileApi } from './toolkit-api-file'
 import type { ToolkitSystemApi } from './toolkit-api-system'
 import type { ToolkitWindowApi } from './toolkit-api-window'
+import type { ToolkitGlobalDataApi } from './toolkit-api-global.ts'
 
 /**
  * 工具箱全局API定义
@@ -38,4 +39,8 @@ export interface ToolkitApi {
    * 事件 API
    */
   event: ToolkitEventApi
+  /**
+   * 全局数据API
+   */
+  global: ToolkitGlobalDataApi
 }
