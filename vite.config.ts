@@ -38,7 +38,8 @@ export default defineConfig({
       // 指定 tsconfig.json 的路径
       tsconfigPath: 'tsconfig.json',
       // 输出目录
-      outDir: 'dist'
+      outDir: 'dist',
+      entryRoot: 'src'
     })
   ]
 })
