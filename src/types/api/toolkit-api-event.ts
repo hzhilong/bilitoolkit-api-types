@@ -1,5 +1,5 @@
 import type { AppThemeState } from '../app-theme'
-import type { LoggedInAccount } from '../bili/bili-account'
+import type { BiliAccountInfo } from '../bili/bili-account.ts'
 
 /**
  * 事件相关的API（单向通信）
@@ -18,7 +18,7 @@ export interface ToolkitEventApi {
   /**
    * 监听账号退出
    */
-  onAccountLogout(listener: (account: LoggedInAccount) => void): Promise<void>
+  onAccountLogout(listener: (account: BiliAccountInfo) => void): Promise<void>
 
   /**
    * 监听事件

@@ -1,4 +1,4 @@
-import type { AccountCookie } from './bili-account'
+import type { BiliAccountCookie } from './bili-account.ts'
 
 /**
  * 登录二维码
@@ -19,5 +19,5 @@ export interface LoginResultOfQRCode {
   timestamp: number;
   message: string;
   // 完善的cookies（带buvid3=，buvid4=）
-  accountCookie?: AccountCookie;
+  accountCookie?: BiliAccountCookie;
 }

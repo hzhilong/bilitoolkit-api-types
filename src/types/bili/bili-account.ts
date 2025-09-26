@@ -3,8 +3,9 @@
 /**
  * 已登录的账号
  */
-export interface LoggedInAccount {
-  _id: string
+export interface BiliAccountInfo {
+  // uid
+  uid: number
   // uid
   mid: number
   // 名称
@@ -30,16 +31,22 @@ export interface LoggedInAccount {
 /**
  * 接口请求中需要的账号cookie
  */
-export interface AccountCookie {
+export interface BiliAccountCookie {
   // cookies
   cookies: string
   // csrf
   bili_jct: string
-  // uid
-  uid: string
 }
 
 /**
- * 已授权给插件的账号
+ * 完整的哔哩哔哩账号信息（包含cookie等隐私数据），插件需要请求授权才能获得
  */
-export interface AuthAccount extends LoggedInAccount, AccountCookie {}
+export interface BiliAccount extends BiliAccountInfo, BiliAccountCookie {
+}
+
+/**
+ * 插件使用BiliAPI模块只需要传这个对象（例子：user.getMyInfo）
+ */
+export interface BiliAccountId {
+  uid: number;
+}
