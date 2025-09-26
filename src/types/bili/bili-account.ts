@@ -3,9 +3,7 @@
 /**
  * 已登录的账号
  */
-export interface BiliAccountInfo {
-  // uid
-  uid: number
+export type BiliAccountInfo = Omit<{
   // uid
   mid: number
   // 名称
@@ -26,7 +24,9 @@ export interface BiliAccountInfo {
   following: number
   // 粉丝数
   follower: number
-}
+  // 其他字段
+  [k: string]: any
+}, 'cookies' | 'bili_jct'>
 
 /**
  * 接口请求中需要的账号cookie

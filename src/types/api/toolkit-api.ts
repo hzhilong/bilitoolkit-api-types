@@ -34,7 +34,7 @@ export interface ToolkitApi {
   /**
    * 哔哩 API
    */
-  biliApi: ToolkitBiliApi
+  bili: ToolkitBiliApi
   /**
    * 事件 API
    */

@@ -1,5 +1,5 @@
 import type { LoginQRCode, LoginResultOfQRCode } from '../bili/bili-login'
-import type { BiliAccountId, BiliAccountInfo } from '../bili/bili-account.ts'
+import type { BiliAccount, BiliAccountCookie, BiliAccountId, BiliAccountInfo } from '../bili/bili-account.ts'
 
 /**
  * 哔哩API 用户模块
@@ -20,5 +20,5 @@ export interface BiliUserApi {
   /**
    * 获取当前用户信息
    */
-  getMyInfo(accountId: BiliAccountId): Promise<BiliAccountInfo>
+  getMyInfo(cookie: BiliAccountCookie): Promise<BiliAccount>
 }
