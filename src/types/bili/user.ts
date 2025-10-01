@@ -50,3 +50,16 @@ export interface BiliAccount extends BiliAccountInfo, BiliAccountCookie {
 export interface BiliAccountId {
   uid: number;
 }
+
+
+/**
+ * VIP 信息
+ */
+export interface VIP {
+  /** 会员类型: 0=无, 1=月度大会员, 2=年度以上大会员 */
+  vipType: number
+  /** 会员到期时间, 时间戳（毫秒） */
+  vipDueDate: number
+  /** 大会员状态: 0=无, 1=有 */
+  vipStatus: number
+}

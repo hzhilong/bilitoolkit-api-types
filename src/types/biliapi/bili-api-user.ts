@@ -1,5 +1,5 @@
-import type { LoginQRCode, LoginResultOfQRCode } from '../bili/bili-login'
-import type { BiliAccount, BiliAccountCookie, BiliAccountId, BiliAccountInfo } from '../bili/bili-account.ts'
+import type { LoginQRCode, LoginResultOfQRCode } from '../bili/user-login.ts'
+import type { BiliAccount, BiliAccountCookie, BiliAccountId, BiliAccountInfo } from '../bili/user.ts'
 
 /**
  * 哔哩API 用户模块

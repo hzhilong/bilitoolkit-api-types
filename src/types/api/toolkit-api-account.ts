@@ -1,4 +1,4 @@
-import type { BiliAccount, BiliAccountInfo } from '../bili/bili-account.ts'
+import type { BiliAccount, BiliAccountInfo } from '../bili/user.ts'
 
 export interface ToolkitAccountApi {
   /**

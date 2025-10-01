@@ -1,5 +1,5 @@
 import type { AppThemeState } from '../app-theme'
-import type { BiliAccountInfo } from '../bili/bili-account.ts'
+import type { BiliAccountInfo } from '../bili/user.ts'
 
 /**
  * 事件相关的API（单向通信）

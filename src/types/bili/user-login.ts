@@ -1,4 +1,4 @@
-import type { BiliAccountCookie } from './bili-account.ts'
+import type { BiliAccountCookie } from './user.ts'
 
 /**
  * 登录二维码
