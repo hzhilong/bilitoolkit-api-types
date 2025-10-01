@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "author": "hzhilong",
   "private": false,
-  "description": "哔哩工具姬 API 的类型定义",
+  "description": "『哔哩工具姬』 API 的类型定义",
   "main": "dist/index.umd.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
