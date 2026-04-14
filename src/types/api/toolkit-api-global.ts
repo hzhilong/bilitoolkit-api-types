@@ -1,4 +1,4 @@
-import { BizResult } from "@ybgnb/utils";
+import { BizResult } from '@ybgnb/utils'
 
 /**
  * 全局数据的API（同窗口）
@@ -12,7 +12,7 @@ export interface ToolkitGlobalDataApi {
    * @param args      参数
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  getData(name: string, timeout: boolean, ...args: any[]): Promise<unknown>;
+  getData(name: string, timeout: boolean, ...args: any[]): Promise<unknown>
 
   /**
    * 获取插件全局数据
@@ -22,7 +22,7 @@ export interface ToolkitGlobalDataApi {
    * @param args      参数
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  getPluginData(pluginId: string, name: string, timeout: boolean, ...args: any[]): Promise<unknown>;
+  getPluginData(pluginId: string, name: string, timeout: boolean, ...args: any[]): Promise<unknown>
 
   /**
    * 注册全局数据
@@ -30,5 +30,5 @@ export interface ToolkitGlobalDataApi {
    * @param getFn
    */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  register(name: string, getFn: (...args: any[]) => Promise<BizResult<any>>): Promise<void>;
+  register(name: string, getFn: (...args: any[]) => Promise<BizResult<any>>): Promise<void>
 }

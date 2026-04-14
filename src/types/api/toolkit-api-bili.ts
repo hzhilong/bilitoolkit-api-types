@@ -1,9 +1,12 @@
-import type { BiliUserApi } from '../biliapi/bili-api-user'
+import type { UserInfo } from '@ybgnb/bili-api'
 
 /**
  * 哔哩API
  */
 export interface ToolkitBiliApi {
-    user: BiliUserApi
+  /**
+   * 切换用户
+   * @description 切换成功后，浏览器环境会被注入相关用户的cookie
+   */
+  switchUser(): Promise<UserInfo>
 }
-

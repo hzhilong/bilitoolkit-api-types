@@ -12,8 +12,8 @@ export type AppThemeBackgroundMode = 'default' | 'follow-primary'
  * 应用主题状态
  */
 export interface AppThemeState {
-  // 当前使用的默认主题下标
-  currPrimaryColorIndex: number
+  // 当前使用的主题下标
+  primaryColorIndex: number
   // 主题色
   primaryColor: string
   // 主题模式

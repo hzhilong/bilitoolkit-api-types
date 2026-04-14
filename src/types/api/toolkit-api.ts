@@ -1,4 +1,3 @@
-import type { ToolkitAccountApi } from './toolkit-api-account'
 import type { ToolkitBiliApi } from './toolkit-api-bili'
 import type { ToolkitDBApi } from './toolkit-api-db'
 import type { ToolkitEventApi } from './toolkit-api-event'
@@ -8,29 +7,25 @@ import type { ToolkitWindowApi } from './toolkit-api-window'
 import type { ToolkitGlobalDataApi } from './toolkit-api-global.ts'
 
 /**
- * 工具箱全局API定义
+ * 工具箱全局 API 定义
  */
 export interface ToolkitApi {
   /**
-   * 窗口管理
+   * 窗口管理 API
    */
   window: ToolkitWindowApi
   /**
-   * 系统级别的API
+   * 系统级别的 API
    */
   system: ToolkitSystemApi
   /**
-   * 数据库API
+   * 数据库 API
    */
   db: ToolkitDBApi
   /**
-   * 文件API
+   * 文件 API
    */
   file: ToolkitFileApi
-  /**
-   * 哔哩账号管理
-   */
-  account: ToolkitAccountApi
   /**
    * 哔哩 API
    */
@@ -40,7 +35,7 @@ export interface ToolkitApi {
    */
   event: ToolkitEventApi
   /**
-   * 全局数据API
+   * 全局数据 API
    */
   global: ToolkitGlobalDataApi
 }
