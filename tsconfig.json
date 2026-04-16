@@ -2,11 +2,11 @@
   "compilerOptions": {
     "rootDir": "src",
     // ================== 代码目标与模块 ==================
-    "target": "ESNext",
+    "target": "ES2015",
     "module": "ESNext",
     "moduleResolution": "bundler",
     "lib": [
-      "ESNext",
+      "ES2015",
       "DOM"
     ],
     "outDir": "./dist",

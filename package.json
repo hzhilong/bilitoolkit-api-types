@@ -5,12 +5,13 @@
   "private": false,
   "description": "『哔哩工具姬』 API 的类型定义",
   "type": "module",
-  "main": "./dist/index.js",
+  "main": "./dist/index.umd.cjs",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./dist/index.js",
+      "require": "./dist/index.umd.cjs"
     }
   },
   "files": [
@@ -50,7 +51,7 @@
     "vite-plugin-dts": "^4.5.4"
   },
   "peerDependencies": {
-    "@ybgnb/utils": "^0.1.4",
+    "@ybgnb/utils": "^0.1.6",
     "@ybgnb/bili-api": "workspace:*"
   }
 }

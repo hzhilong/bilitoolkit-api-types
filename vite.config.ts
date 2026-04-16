@@ -26,7 +26,15 @@ export default defineConfig((_env) => {
         entry: {
           index: path.resolve(__dirname, 'src/index.ts'),
         },
-        formats: ['es'],
+        // 库的名称，会作为全局变量名使用
+        name: 'bilitoolkit-api-types',
+        formats: ['es', 'cjs'],
+        fileName: (format, entryName) => {
+          if (format === 'es') {
+            return `${entryName}.js`
+          }
+          return `${entryName}.umd.cjs`
+        },
       },
       sourcemap: true,
       rolldownOptions: {
@@ -35,6 +43,11 @@ export default defineConfig((_env) => {
         output: {
           // 不保留目录结构
           preserveModules: false,
+          // 在 UMD 构建模式下为这些外部化的依赖提供一个全局变量
+          globals: {
+            '@ybgnb/bili-api': '@ybgnb/bili-api',
+            '@ybgnb/utils': '@ybgnb/utils',
+          },
         },
       },
     },
