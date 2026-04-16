@@ -5,6 +5,7 @@ import type { ToolkitFileApi } from './toolkit-api-file'
 import type { ToolkitSystemApi } from './toolkit-api-system'
 import type { ToolkitWindowApi } from './toolkit-api-window'
 import type { ToolkitGlobalDataApi } from './toolkit-api-global.ts'
+import type { ToolkitUserApi } from './toolkit-api-user'
 
 /**
  * 工具箱全局 API 定义
@@ -27,7 +28,11 @@ export interface ToolkitApi {
    */
   file: ToolkitFileApi
   /**
-   * 哔哩 API
+   * 用户 API
+   */
+  user: ToolkitUserApi
+  /**
+   * bili API
    */
   bili: ToolkitBiliApi
   /**
