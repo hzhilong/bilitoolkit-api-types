@@ -1,4 +1,4 @@
-import type { UserInfo } from '@ybgnb/bili-api'
+import type { UserInfoWithCookie } from '@ybgnb/bili-api'
 
 /**
  * 用户 API
@@ -6,7 +6,18 @@ import type { UserInfo } from '@ybgnb/bili-api'
 export interface ToolkitUserApi {
   /**
    * 切换用户
-   * @description 切换成功后，浏览器环境会被注入相关用户的cookie
+   * @param injectCookie 切换成功后，是否往浏览器环境注入用cookie
+   * @default false
    */
-  switchUser(): Promise<UserInfo>
+  switchUser(injectCookie?: boolean): Promise<UserInfoWithCookie>
+
+  /**
+   * 删除当前浏览器环境的用户cookie
+   */
+  delCurrUserCookie(): Promise<void>
+
+  /**
+   * 获取用户 cookie
+   */
+  getCurrUserCookie(): Promise<string[]>
 }
