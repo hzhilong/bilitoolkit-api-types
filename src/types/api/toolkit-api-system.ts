@@ -1,5 +1,5 @@
-import type { AppLog } from '../app-log'
-import type { AppThemeState } from '../app-theme'
+import type { AppLog } from '../common/app-log'
+import type { AppThemeState } from '../common/app-theme'
 
 /**
  * 系统相关的API

@@ -1,24 +1,31 @@
-import type {TaskConfig, TaskConfigSchema} from "./config";
-import type {Logger} from "../../common/logger";
-import type {TaskSchedule} from "./schedule";
+/* eslint-disable @typescript-eslint/no-explicit-any */
+import type { TaskConfigSchema, TaskConfigField, InferConfig } from './config'
+import type { Logger } from '../../common/logger'
+import type { TaskSchedule } from './schedule'
+import type { ToolkitApi } from '../../api/toolkit-api'
 
 /**
  * 任务执行上下文
  */
-export interface TaskContext {
+export interface TaskContext<C = Record<string, any>> {
   /** 用户填写的配置 */
-  config: TaskConfig
+  config?: C
 
   /** 日志记录器 */
   logger: Logger
 
-  /** 当前任务实例 ID */
-  taskId: string
+  /** 工具 API */
+  api: Omit<ToolkitApi, 'window' | 'system' | 'user' | 'bili'>
 
-  /** 触发方式 手动/自动 */
-  trigger: 'manual' | 'schedule'
+  /** 网络请求方法 */
+  fetcher: typeof fetch
 
-  /** 本次执行时间 */
+  /**
+   * 取消信号
+   */
+  signal?: AbortSignal
+
+  /** 执行时间 */
   runAt: Date
 }
 
@@ -29,27 +36,28 @@ export interface TaskResult {
   /** 是否执行成功 */
   success: boolean
   /** 简要信息 */
-  message?: string
+  message: string
+  /** 详情，支持html */
+  details?: string
 }
 
 /**
  * 定时任务插件接口
  */
-export interface TaskPlugin {
-
+export interface TaskPlugin<T extends readonly TaskConfigField[] = any> {
   /**
-   * 获取任务配置结构（用于渲染配置 UI）
+   * 任务配置结构定义
    */
-  getConfigSchema(): Promise<TaskConfigSchema>
+  taskConfigSchema?: TaskConfigSchema<T>
 
   /**
-   * 获取调度配置（可选）
+   * 获取调度配置
    * - 不提供则表示该任务仅支持手动执行
    */
-  getDefaultSchedule?(config: TaskConfig): TaskSchedule
+  defaultSchedule?: TaskSchedule
 
   /**
    * 执行任务
    */
-  run(context: TaskContext): Promise<TaskResult>
+  run(context: TaskContext<InferConfig<T>>): Promise<TaskResult>
 }
