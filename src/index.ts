@@ -10,3 +10,7 @@ export * from "./types/api/toolkit-api-system";
 export * from "./types/api/toolkit-api-user";
 export * from "./types/api/toolkit-api-window";
 export * from "./types/api/toolkit-api";
+export * from "./types/common/logger";
+export * from "./types/plugin/task/config";
+export * from "./types/plugin/task/schedule";
+export * from "./types/plugin/task/task";

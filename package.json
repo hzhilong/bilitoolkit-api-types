@@ -1,9 +1,9 @@
 {
-  "name": "bilitoolkit-api-types",
-  "version": "0.0.2",
+  "name": "bilitoolkit-types",
+  "version": "0.0.1",
   "author": "hzhilong",
   "private": false,
-  "description": "『哔哩工具姬』 API 的类型定义",
+  "description": "『哔哩工具姬』公共类型定义",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -22,12 +22,12 @@
     "format": "prettier --write .",
     "barrelsby": "rimraf \"./src/index.ts\" && barrelsby -c barrelsby.json --noHeader --location top",
     "build": "vite build --mode library",
-    "npm login": " npm login",
-    "npm publish": " npm publish --access public"
+    "npm login": "npm login",
+    "npm publish": "npm publish --access public"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/hzhilong/bilitoolkit-api-types"
+    "url": "https://github.com/hzhilong/bilitoolkit-types"
   },
   "keywords": [
     "BiliToolkit",
@@ -35,9 +35,9 @@
   ],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/hzhilong/bilitoolkit-api-types/issues"
+    "url": "https://github.com/hzhilong/bilitoolkit-types/issues"
   },
-  "homepage": "https://github.com/hzhilong/bilitoolkit-api-types#readme",
+  "homepage": "https://github.com/hzhilong/bilitoolkit-types#readme",
   "devDependencies": {
     "eslint": "^9.35.0",
     "eslint-config-prettier": "^10.1.8",
