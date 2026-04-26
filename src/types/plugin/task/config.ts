@@ -18,7 +18,7 @@ export interface TaskConfigField<Name extends string = string> {
   label: string
 
   /** 字段类型 */
-  type: 'user' | 'users' | 'input' | 'textarea' | 'number' | 'select' | 'switch'
+  type: 'user' | 'users' | 'input' | 'textarea' | 'number' | 'select' | 'checkbox' | 'switch'
 
   /** 是否必填 */
   required?: boolean

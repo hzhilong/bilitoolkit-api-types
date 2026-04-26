@@ -1,11 +1,11 @@
-import type { ToolkitBiliApi } from './toolkit-api-bili'
-import type { ToolkitDBApi } from './toolkit-api-db'
-import type { ToolkitEventApi } from './toolkit-api-event'
-import type { ToolkitFileApi } from './toolkit-api-file'
-import type { ToolkitSystemApi } from './toolkit-api-system'
-import type { ToolkitWindowApi } from './toolkit-api-window'
-import type { ToolkitGlobalDataApi } from './toolkit-api-global.ts'
-import type { ToolkitUserApi } from './toolkit-api-user'
+import type { ToolkitBiliApi } from './toolkit-api-bili.js'
+import type { ToolkitDBApi } from './toolkit-api-db.js'
+import type { ToolkitEventApi } from './toolkit-api-event.js'
+import type { ToolkitFileApi } from './toolkit-api-file.js'
+import type { ToolkitSystemApi } from './toolkit-api-system.js'
+import type { ToolkitWindowApi } from './toolkit-api-window.js'
+import type { ToolkitGlobalDataApi } from './toolkit-api-global.js'
+import type { ToolkitUserApi } from './toolkit-api-user.js'
 
 /**
  * 工具箱全局 API 定义

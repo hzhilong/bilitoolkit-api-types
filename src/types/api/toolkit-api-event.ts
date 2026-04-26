@@ -1,4 +1,4 @@
-import type { AppThemeState } from '../common/app-theme'
+import type { AppThemeState } from '../common/app-theme.js'
 import type { UserCard } from '@ybgnb/bili-api'
 
 /**

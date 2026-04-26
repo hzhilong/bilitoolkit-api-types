@@ -1,4 +1,4 @@
-import type { UserInfoWithCookie } from '@ybgnb/bili-api'
+import type { UserInfoWithCookie, UserCookie } from '@ybgnb/bili-api'
 
 /**
  * 用户 API
@@ -20,4 +20,15 @@ export interface ToolkitUserApi {
    * 获取用户 cookie
    */
   getCurrUserCookie(): Promise<string[]>
+
+  /**
+   * 切换当前用户
+   * @description 切换成功后，会往浏览器环境注入用cookie
+   */
+  switchCurrUser(user: UserInfoWithCookie): Promise<void>
+
+  /**
+   * 通过用户cookie获取用户信息，可用于检测cookie有效性
+   */
+  getMyInfoByCookie(userCookie: UserCookie): Promise<UserInfoWithCookie>
 }

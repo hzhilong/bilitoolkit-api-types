@@ -1,4 +1,4 @@
-import type { BiliApiClientConfig, BiliApiMethod } from './bili-api-invoke'
+import type { BiliApiClientConfig, BiliApiMethod } from './bili-api-invoke.js'
 
 /**
  * bili API

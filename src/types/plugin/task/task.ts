@@ -1,8 +1,10 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import type { TaskConfigSchema, TaskConfigField, InferConfig } from './config'
-import type { Logger } from '../../common/logger'
-import type { TaskSchedule } from './schedule'
-import type { ToolkitApi } from '../../api/toolkit-api'
+import type { TaskConfigField, InferConfig, TaskConfigSchema } from './config.js'
+import type { TaskLogger } from './logger.js'
+import type { ToolkitApi } from '../../api/toolkit-api.js'
+import type { TaskSchedule } from './schedule.js'
+
+export type TaskPluginToolkitApi = Omit<ToolkitApi, 'window' | 'system' | 'user' | 'bili'>
 
 /**
  * 任务执行上下文
@@ -12,21 +14,15 @@ export interface TaskContext<C = Record<string, any>> {
   config?: C
 
   /** 日志记录器 */
-  logger: Logger
+  logger: TaskLogger
 
   /** 工具 API */
-  api: Omit<ToolkitApi, 'window' | 'system' | 'user' | 'bili'>
-
-  /** 网络请求方法 */
-  fetcher: typeof fetch
+  api: TaskPluginToolkitApi
 
   /**
    * 取消信号
    */
   signal?: AbortSignal
-
-  /** 执行时间 */
-  runAt: Date
 }
 
 /**
@@ -46,18 +42,34 @@ export interface TaskResult {
  */
 export interface TaskPlugin<T extends readonly TaskConfigField[] = any> {
   /**
-   * 任务配置结构定义
+   * 任务配置结构定义（已改成从plugin-meta.json读取）
    */
-  taskConfigSchema?: TaskConfigSchema<T>
+  //  taskConfigSchema?: TaskConfigSchema<T>
 
   /**
-   * 获取调度配置
+   * 获取调度配置（已改成从plugin-meta.json读取）
    * - 不提供则表示该任务仅支持手动执行
    */
-  defaultSchedule?: TaskSchedule
+  //  defaultSchedule?: TaskSchedule
 
   /**
    * 执行任务
    */
   run(context: TaskContext<InferConfig<T>>): Promise<TaskResult>
+}
+
+/**
+ * 任务插件元信息
+ */
+export interface TaskPluginMeta<T extends readonly TaskConfigField[] = any> {
+  /**
+   * 任务配置结构定义
+   */
+  taskConfigSchema?: TaskConfigSchema<T>
+
+  /**
+   * 调度配置
+   * - 不提供则表示该任务仅支持手动执行
+   */
+  taskSchedule?: TaskSchedule
 }

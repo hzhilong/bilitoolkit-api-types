@@ -3,16 +3,16 @@
  */
 export type TaskSchedule =
   | {
-  /** cron 表达式调度 */
-  type: 'cron'
+      /** cron 表达式调度 */
+      type: 'cron'
 
-  /** cron 表达式 */
-  expression: string
-}
+      /** cron 表达式 */
+      value: string
+    }
   | {
-  /** 固定间隔调度 */
-  type: 'interval'
+      /** 固定间隔调度 */
+      type: 'interval'
 
-  /** 间隔时间（毫秒） */
-  ms: number
-}
+      /** 间隔时间（秒） */
+      value: string
+    }
