@@ -10,7 +10,7 @@ export default defineConfig(() => {
       index: resolve(root, './src/index.ts'),
     },
     outDir: 'dist',
-    format: ['esm', 'cjs'],
+    format: ['esm'],
     sourcemap: true,
     dts: true,
     clean: true,
