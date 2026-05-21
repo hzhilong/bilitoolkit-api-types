@@ -6,6 +6,11 @@ import type { AppThemeState } from '../common/app-theme.js'
  */
 export interface ToolkitSystemApi {
   /**
+   * ping
+   * 主进程返回 true
+   */
+  ping(): Promise<boolean>
+  /**
    * 使用系统默认浏览器浏览网页
    */
   browsePage(path: string): Promise<void>

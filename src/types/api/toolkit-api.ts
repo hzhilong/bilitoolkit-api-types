@@ -6,6 +6,7 @@ import type { ToolkitSystemApi } from './toolkit-api-system.js'
 import type { ToolkitWindowApi } from './toolkit-api-window.js'
 import type { ToolkitGlobalDataApi } from './toolkit-api-global.js'
 import type { ToolkitUserApi } from './toolkit-api-user.js'
+import type { ToolkitTimerApi } from './toolkit-api-timer.js'
 
 /**
  * 工具箱全局 API 定义
@@ -43,4 +44,8 @@ export interface ToolkitApi {
    * 全局数据 API
    */
   global: ToolkitGlobalDataApi
+  /**
+   * 定时器 API
+   */
+  timer: ToolkitTimerApi
 }
