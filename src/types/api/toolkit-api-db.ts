@@ -3,6 +3,10 @@
  */
 export interface ToolkitDBApi {
   /**
+   * 获取当前环境的根目录路径
+   */
+  getRootDir(): Promise<string>
+  /**
    * 判断是否存在该文档
    * @param id 文档id
    */

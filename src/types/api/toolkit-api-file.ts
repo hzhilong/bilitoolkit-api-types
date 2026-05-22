@@ -3,6 +3,10 @@
  */
 export interface ToolkitFileApi {
   /**
+   * 获取当前环境的根目录路径
+   */
+  getRootDir(): Promise<string>
+  /**
    * 判断是否文件是否存在
    */
   exists(filePath: string): Promise<boolean>
