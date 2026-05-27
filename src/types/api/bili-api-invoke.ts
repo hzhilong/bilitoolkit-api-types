@@ -33,3 +33,18 @@ export type BiliApiProxy = {
       }
     : never
 }
+
+/**
+ * api 代理的上下文
+ */
+export interface ApiProxyContext {
+  /** 由createBiliClient创建的客户端id */
+  clientId: string
+  /** 中止信号（自己传一个唯一ID） */
+  abortSignalId?: AbortSignalId
+}
+
+/**
+ * api 终止信号
+ */
+export type AbortSignalId = string
