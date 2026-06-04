@@ -1,4 +1,4 @@
-import { type AnyFn, BaseApi, BaseService, BiliClient, type BiliClientConfig, type FunctionKeys } from '@ybgnb/bili-api'
+import { BaseApi, BaseService, BiliClient, type BiliClientConfig, type FunctionKeys } from '@ybgnb/bili-api'
 
 /**
  * bili-api 客户端配置（用于主进程代理发起 bili-api ）
@@ -24,13 +24,7 @@ export type BiliApiMethod = {
  */
 export type BiliApiProxy = {
   [K in keyof BiliClient]: BiliClient[K] extends BaseService | BaseApi
-    ? {
-        [M in keyof BiliClient[K] as BiliClient[K][M] extends AnyFn ? M : never]: BiliClient[K][M] extends (
-          ...args: infer P
-        ) => infer R
-          ? (...args: P) => R
-          : never
-      }
+    ? Pick<BiliClient[K], FunctionKeys<BiliClient[K]>>
     : never
 }
 
