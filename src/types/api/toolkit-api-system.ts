@@ -1,5 +1,6 @@
 import type { AppLog } from '../common/app-log.js'
 import type { AppThemeState } from '../common/app-theme.js'
+import type { LogLevel } from '@ybgnb/utils'
 
 /**
  * 系统相关的API
@@ -24,6 +25,11 @@ export interface ToolkitSystemApi {
    * 保存日志
    */
   saveLog(appLog: AppLog): Promise<void>
+
+  /**
+   * 获取日志级别
+   */
+  getLogLevel(): Promise<LogLevel>
 
   /**
    * 系统是否处于深色模式（系统模式，非应用设置）

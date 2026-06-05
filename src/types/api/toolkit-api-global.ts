@@ -1,4 +1,4 @@
-import { BizResult } from '@ybgnb/utils'
+import type { BizResult } from '@ybgnb/utils'
 
 /**
  * 全局数据的API（同窗口）

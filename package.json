@@ -18,7 +18,7 @@
   "scripts": {
     "check": "tsc -p tsconfig.dev.json --noEmit && eslint .",
     "lint": "eslint . --fix",
-    "format": "prettier --write .",
+    "format": "prettier --write src/",
     "barrelsby": "barrelsby -c barrelsby.json && import-suffixer \"src/**/*.ts\"",
     "build": "tsup",
     "npm login": "npm login",
@@ -49,6 +49,6 @@
   },
   "peerDependencies": {
     "@ybgnb/bili-api": "workspace:*",
-    "@ybgnb/utils": "^0.1.9"
+    "@ybgnb/utils": "^0.2.8"
   }
 }

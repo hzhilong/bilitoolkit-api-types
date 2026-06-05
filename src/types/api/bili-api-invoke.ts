@@ -1,4 +1,5 @@
-import { BaseApi, BaseService, BiliClient, type BiliClientConfig, type FunctionKeys } from '@ybgnb/bili-api'
+import { BaseApi, BaseService, BiliClient, type BiliClientConfig } from '@ybgnb/bili-api'
+import type { FunctionKeys } from '@ybgnb/utils'
 
 /**
  * bili-api 客户端配置（用于主进程代理发起 bili-api ）

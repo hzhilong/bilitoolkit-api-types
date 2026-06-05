@@ -12,6 +12,5 @@ export * from "./types/api/toolkit-api.js";
 export * from "./types/common/app-log.js";
 export * from "./types/common/app-theme.js";
 export * from "./types/plugin/task/config.js";
-export * from "./types/plugin/task/logger.js";
 export * from "./types/plugin/task/schedule.js";
 export * from "./types/plugin/task/task.js";

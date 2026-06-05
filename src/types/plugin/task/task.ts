@@ -1,10 +1,10 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { TaskConfigField, InferConfig, TaskConfigSchema } from './config.js'
-import type { TaskLogger } from './logger.js'
 import type { ToolkitApi } from '../../api/toolkit-api.js'
 import type { TaskSchedule } from './schedule.js'
+import type { Logger } from '@ybgnb/utils'
 
-export type TaskPluginToolkitApi = Omit<ToolkitApi, 'window' | 'system' | 'user' | 'bili'>
+export type TaskPluginToolkitApi = Omit<ToolkitApi, 'window' | 'user' | 'bili'>
 
 /**
  * 任务执行上下文
@@ -14,7 +14,7 @@ export interface TaskContext<C = Record<string, any>> {
   config?: C
 
   /** 日志记录器 */
-  logger: TaskLogger
+  logger: Logger
 
   /** 工具 API */
   api: TaskPluginToolkitApi

@@ -1,10 +1,6 @@
-export type LogLevel = 'trace' | 'debug' | 'info' | 'warn' | 'error' | 'fatal'
+import type { LogLevel } from '@ybgnb/utils'
 
-/**
- * 应用日志
- */
 export interface AppLog {
   level: LogLevel
-  message: unknown
-  args?: unknown[]
+  data: string[]
 }
