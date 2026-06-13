@@ -14,7 +14,7 @@ export default defineConfig(() => {
     sourcemap: true,
     dts: true,
     clean: true,
-    minify: true,
+    minify: false,
     splitting: false,
     tsconfig: resolve(root, `tsconfig.dev.json`),
     esbuildOptions(options) {

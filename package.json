@@ -2,7 +2,7 @@
   "name": "bilitoolkit-types",
   "version": "0.0.1",
   "author": "hzhilong",
-  "description": "『哔哩工具姬』公共类型定义",
+  "description": "『哔哩工具姬』类型库",
   "type": "module",
   "types": "./dist/index.d.ts",
   "module": "./dist/index.js",
@@ -22,7 +22,7 @@
     "barrelsby": "barrelsby -c barrelsby.json && import-suffixer \"src/**/*.ts\"",
     "build": "tsup",
     "npm login": "npm login",
-    "npm publish": "npm publish --access public"
+    "pnpm publish": "pnpm publish --access public"
   },
   "repository": {
     "type": "git",
@@ -48,7 +48,7 @@
     "typescript-eslint": "^8.43.0"
   },
   "peerDependencies": {
-    "@ybgnb/bili-api": "workspace:*",
+    "@ybgnb/bili-api": "workspace:^",
     "@ybgnb/utils": "^0.2.8"
   }
 }

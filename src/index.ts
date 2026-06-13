@@ -9,6 +9,7 @@ export * from "./types/api/toolkit-api-timer.js";
 export * from "./types/api/toolkit-api-user.js";
 export * from "./types/api/toolkit-api-window.js";
 export * from "./types/api/toolkit-api.js";
+export * from "./types/common/app-error.js";
 export * from "./types/common/app-log.js";
 export * from "./types/common/app-theme.js";
 export * from "./types/plugin/task/config.js";
