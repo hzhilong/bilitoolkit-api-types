@@ -21,8 +21,14 @@ export interface ToolkitDBApi {
   /**
    * 初始化文档
    * @param id    文档id
+   */
+  init<T extends object>(id: string): Promise<T | null>
+  /**
+   * 初始化文档
+   * @param id    文档id
    * @param defaultData  文档默认内容
    */
+  init<T extends object>(id: string, defaultData: T): Promise<T>
   init<T extends object>(id: string, defaultData?: T): Promise<T | null>
 
   /**
