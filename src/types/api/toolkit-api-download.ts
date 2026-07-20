@@ -52,10 +52,12 @@ export interface ToolkitDownloadApi {
    * 获取下载任务的分页信息
    */
   fetchPage(pageParams: PageParams, filter: DownloadTaskFilters): Promise<PageResult<DownloadTask>>
+
   /**
    * 监听下载任务的更新（不包含移除和新建）
+   * @return 解绑函数
    */
-  onUpdated(callback: (task: DownloadTask) => void): Promise<void>
+  onUpdated(callback: (task: DownloadTask) => void): Promise<() => void>
 }
 
 /**

@@ -1,4 +1,4 @@
-import type { VideoStat, VideoOwner } from '@ybgnb/bili-api'
+import type { VideoStat, VideoOwner, VideoZoneV2Id } from '@ybgnb/bili-api'
 
 /**
  * 视频信息快照
@@ -11,12 +11,14 @@ export interface VideoInfoSnapshot {
   aid: number
 
   /**
+   * 分区 tid
+   * @see 详情见[视频分区一览]
+   */
+  tid: number
+  /**
    * 分区 tid (v2)
    */
-  tid_v2: number
-
-  /** 子分区名称 (v2) */
-  tname_v2: string
+  tid_v2: VideoZoneV2Id
 
   /** 稿件封面图片 URL */
   pic: string
