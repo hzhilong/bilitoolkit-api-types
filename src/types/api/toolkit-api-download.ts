@@ -58,6 +58,11 @@ export interface ToolkitDownloadApi {
    * @return 解绑函数
    */
   onUpdated(callback: (task: DownloadTask) => void): Promise<() => void>
+
+  /**
+   * 打开文件夹
+   */
+  openFolder(id: number, videoIndex: number, partIndex: number): Promise<void>
 }
 
 /**
