@@ -19,10 +19,11 @@ export interface TaskContext<C = Record<string, any>> {
   /** 工具 API */
   api: TaskPluginToolkitApi
 
-  /**
-   * 取消信号
-   */
+  /** 取消信号 */
   signal?: AbortSignal
+
+  /** 是否为开发环境 */
+  isDev: boolean
 }
 
 /**

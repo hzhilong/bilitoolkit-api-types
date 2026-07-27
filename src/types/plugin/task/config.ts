@@ -17,7 +17,10 @@ export interface TaskConfigField<Name extends string = string> {
   /** 字段显示名称 */
   label: string
 
-  /** 字段类型 */
+  /**
+   * 字段类型
+   * 为 'user'：值仍然为 UserInfoWithCookie[]
+   */
   type: 'user' | 'users' | 'input' | 'textarea' | 'number' | 'select' | 'checkbox' | 'switch'
 
   /** 是否必填 */
