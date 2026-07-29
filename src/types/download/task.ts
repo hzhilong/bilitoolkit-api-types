@@ -77,4 +77,6 @@ export interface DownloadTaskResult {
 export interface DownloadSettings {
   /** 自动合并下载的音频和视频 */
   autoMerge?: boolean
+  /** 当下载链接失效时，自动尝试重新解析资源地址，获取有效链接继续下载 */
+  autoReparseOnUrlExpired?: boolean
 }

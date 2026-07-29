@@ -1,6 +1,6 @@
 {
   "name": "bilitoolkit-types",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "author": "hzhilong",
   "description": "『哔哩工具姬』类型库",
   "type": "module",

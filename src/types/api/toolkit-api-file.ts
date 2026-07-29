@@ -43,6 +43,16 @@ export interface ToolkitFileApi {
    * @param flags     打开模式
    */
   open(filePath: string, flags?: string | number): Promise<FileHandle>
+
+  /**
+   * 获取唯一文件名
+   * 如果文件已存在，则自动添加序号避免重名
+   * 例如：file.mp4 -> file - 1.
+   *
+   * @param fileName 文件名
+   * @param fileDir 相对目录
+   */
+  getUniqueFileName(fileName: string, fileDir?: string): Promise<string>
 }
 
 /**
