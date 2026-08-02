@@ -20,7 +20,7 @@ export interface ToolkitFileApi {
   /**
    * 写入文件
    */
-  write(filePath: string, content: Uint8Array): Promise<void>
+  write(filePath: string, content: Uint8Array, overwrite?: boolean): Promise<void>
 
   /**
    * 分块写入

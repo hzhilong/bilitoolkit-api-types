@@ -17,9 +17,14 @@ export interface ToolkitSystemApi {
   browsePage(path: string): Promise<void>
 
   /**
-   * 打开资源管理器并定位到文件或者文件夹
+   * 打开资源管理器并定位到文件或者文件夹（绝对路径）
    */
   showItemInFolder(path: string): Promise<void>
+
+  /**
+   * 打开资源管理器并定位到文件或者文件夹（相对于当前插件文件夹的路径）
+   */
+  showItemInPluginFolder(relativePath: string): Promise<void>
 
   /**
    * 保存日志
