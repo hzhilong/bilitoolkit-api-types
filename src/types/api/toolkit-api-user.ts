@@ -1,4 +1,4 @@
-import type { UserInfoWithCookie, UserCookie } from '@ybgnb/bili-api'
+import type { UserInfoWithCookie, UserCookie, CookiesSetDetails } from '@ybgnb/bili-api'
 
 /**
  * 用户 API
@@ -31,4 +31,19 @@ export interface ToolkitUserApi {
    * 通过用户cookie获取用户信息，可用于检测cookie有效性
    */
   getMyInfoByCookie(userCookie: UserCookie): Promise<UserInfoWithCookie>
+
+  /**
+   * 获取 cookie（bili）
+   */
+  getCookie(name: string): Promise<CookiesSetDetails[]>
+
+  /**
+   * 设置 cookie（bili）
+   */
+  setCookie(details: CookiesSetDetails): Promise<void>
+
+  /**
+   * 移除 cookie（bili）
+   */
+  removeCookie(name: string): Promise<void>
 }
