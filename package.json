@@ -1,6 +1,6 @@
 {
   "name": "bilitoolkit-types",
-  "version": "0.0.7",
+  "version": "1.0.0",
   "author": "hzhilong",
   "description": "『哔哩工具姬』类型库",
   "type": "module",
@@ -50,6 +50,6 @@
   },
   "peerDependencies": {
     "@ybgnb/bili-api": "workspace:^",
-    "@ybgnb/utils": "^0.3.3"
+    "@ybgnb/utils": "^1.0.0"
   }
 }
