@@ -5,6 +5,7 @@ export * from "./types/api/toolkit-api-download.js";
 export * from "./types/api/toolkit-api-event.js";
 export * from "./types/api/toolkit-api-file.js";
 export * from "./types/api/toolkit-api-global.js";
+export * from "./types/api/toolkit-api-media.js";
 export * from "./types/api/toolkit-api-system.js";
 export * from "./types/api/toolkit-api-timer.js";
 export * from "./types/api/toolkit-api-user.js";

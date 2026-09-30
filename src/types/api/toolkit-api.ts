@@ -8,6 +8,7 @@ import type { ToolkitGlobalDataApi } from './toolkit-api-global.js'
 import type { ToolkitUserApi } from './toolkit-api-user.js'
 import type { ToolkitTimerApi } from './toolkit-api-timer.js'
 import type { ToolkitDownloadApi } from './toolkit-api-download.js'
+import type { ToolkitMediaApi } from './toolkit-api-media.js'
 
 /**
  * 工具箱全局 API 定义
@@ -53,4 +54,9 @@ export interface ToolkitApi {
    * 文件下载 API
    */
   download: ToolkitDownloadApi
+
+  /**
+   * 视频等媒体文件的受控处理能力
+   */
+  media: ToolkitMediaApi
 }
